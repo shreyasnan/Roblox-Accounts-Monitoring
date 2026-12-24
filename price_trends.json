@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:32:07.562467",
+  "generated_at": "2026-12-24T15:24:59.430330",
   "data_points": 91,
   "trends": [
     {
@@ -5235,7 +5235,7 @@
       "Eldorado.gg": {
         "status": "ok",
         "scraped_count": 48,
-        "expected_count": 45,
+        "expected_count": 48,
         "is_suspect": false,
         "note": null
       },
@@ -5282,11 +5282,11 @@
         "note": null
       },
       "ZeusX": {
-        "status": "ok",
-        "scraped_count": 12,
+        "status": "failed",
+        "scraped_count": 0,
         "expected_count": 12,
-        "is_suspect": false,
-        "note": null
+        "is_suspect": true,
+        "note": "Got 0 listings, expected ~12"
       }
     },
     "Fortnite": {
