@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T16:03:01.688053",
+    "generated_at": "2027-01-01T16:22:28.185385",
     "data_source": "Live scraping from Eldorado.gg, U7Buy, PlayerAuctions, Z2U, eBay, G2G, PlayHub, ZeusX",
-    "scrape_date": "2026-12-31",
+    "scrape_date": "2027-01-01",
     "platforms": [
       "Roblox",
       "Fortnite",
@@ -19,8 +19,8 @@
       "PlayHub",
       "ZeusX"
     ],
-    "total_listings_scraped": 121,
-    "total_on_site": 62236,
+    "total_listings_scraped": 211,
+    "total_on_site": 66178,
     "version": "3.1.0-live"
   },
   "platform_summary": {
@@ -33,7 +33,7 @@
           "search_url": "https://www.eldorado.gg/roblox-accounts-for-sale/a/70-1-0"
         },
         "U7Buy": {
-          "total_on_site": 17691,
+          "total_on_site": 17798,
           "scraped_count": 0,
           "search_url": "https://www.u7buy.com/roblox/roblox-accounts"
         },
@@ -43,7 +43,7 @@
           "search_url": "https://www.playerauctions.com/roblox-account/"
         },
         "Z2U": {
-          "total_on_site": 2605,
+          "total_on_site": 2558,
           "scraped_count": 1,
           "search_url": "https://www.z2u.com/rbl/accounts-5-2941"
         },
@@ -76,7 +76,7 @@
       "avg_price_usd": 0
     },
     "Fortnite": {
-      "total_listings_across_sources": 24,
+      "total_listings_across_sources": 84,
       "sources": {
         "Eldorado.gg": {
           "total_on_site": 5,
@@ -84,13 +84,13 @@
           "search_url": "https://www.eldorado.gg/fortnite-accounts-for-sale/a/16-1-0"
         },
         "U7Buy": {
-          "total_on_site": 26747,
+          "total_on_site": 27356,
           "scraped_count": 0,
           "search_url": "https://www.u7buy.com/fortnite/fortnite-accounts"
         },
         "PlayerAuctions": {
-          "total_on_site": 0,
-          "scraped_count": 0,
+          "total_on_site": 551,
+          "scraped_count": 60,
           "search_url": "https://www.playerauctions.com/fortnite-account/"
         },
         "Z2U": {
@@ -107,12 +107,14 @@
       "price_min": 0,
       "price_max": 0,
       "categories": {
-        "General": 24
+        "General": 24,
+        "Items / Currency": 30,
+        "OG / Veteran Account": 14
       },
       "avg_price_usd": 0
     },
     "Minecraft": {
-      "total_listings_across_sources": 24,
+      "total_listings_across_sources": 84,
       "sources": {
         "Eldorado.gg": {
           "total_on_site": 24,
@@ -120,13 +122,13 @@
           "search_url": "https://www.eldorado.gg/minecraft-accounts/a/61-1-0"
         },
         "U7Buy": {
-          "total_on_site": 2261,
+          "total_on_site": 2203,
           "scraped_count": 0,
           "search_url": "https://www.u7buy.com/minecraft/minecraft-accounts"
         },
         "PlayerAuctions": {
-          "total_on_site": 0,
-          "scraped_count": 0,
+          "total_on_site": 75,
+          "scraped_count": 60,
           "search_url": "https://www.playerauctions.com/minecraft-account/"
         },
         "Z2U": {
@@ -143,12 +145,14 @@
       "price_min": 0,
       "price_max": 0,
       "categories": {
-        "General": 24
+        "General": 26,
+        "Items / Currency": 28,
+        "OG / Veteran Account": 3
       },
       "avg_price_usd": 0
     },
     "Steam": {
-      "total_listings_across_sources": 24,
+      "total_listings_across_sources": 84,
       "sources": {
         "Eldorado.gg": {
           "total_on_site": 24,
@@ -156,13 +160,13 @@
           "search_url": "https://www.eldorado.gg/steam-accounts/a/42-0-0"
         },
         "U7Buy": {
-          "total_on_site": 12831,
+          "total_on_site": 13004,
           "scraped_count": 0,
           "search_url": "https://www.u7buy.com/steam/steam-accounts"
         },
         "PlayerAuctions": {
-          "total_on_site": 0,
-          "scraped_count": 0,
+          "total_on_site": 2532,
+          "scraped_count": 60,
           "search_url": "https://www.playerauctions.com/steam-account/"
         },
         "Z2U": {
@@ -179,7 +183,10 @@
       "price_min": 0,
       "price_max": 0,
       "categories": {
-        "General": 24
+        "General": 31,
+        "Items / Currency": 14,
+        "OG / Veteran Account": 20,
+        "Age Verified": 1
       },
       "avg_price_usd": 0
     }
@@ -197,7 +204,7 @@
     },
     "U7Buy": {
       "total_listings": 0,
-      "total_on_site": 59530,
+      "total_on_site": 60361,
       "platforms": [
         "Roblox",
         "Fortnite",
@@ -206,8 +213,8 @@
       ]
     },
     "PlayerAuctions": {
-      "total_listings": 0,
-      "total_on_site": 0,
+      "total_listings": 180,
+      "total_on_site": 3158,
       "platforms": [
         "Roblox",
         "Fortnite",
@@ -217,7 +224,7 @@
     },
     "Z2U": {
       "total_listings": 1,
-      "total_on_site": 2605,
+      "total_on_site": 2558,
       "platforms": [
         "Roblox",
         "Fortnite",
@@ -259,12 +266,34 @@
   },
   "category_summary": {
     "General": {
-      "count": 121,
+      "count": 130,
       "platforms": {
         "Roblox": 49,
         "Fortnite": 24,
-        "Minecraft": 24,
-        "Steam": 24
+        "Minecraft": 26,
+        "Steam": 31
+      }
+    },
+    "Items / Currency": {
+      "count": 72,
+      "platforms": {
+        "Fortnite": 30,
+        "Minecraft": 28,
+        "Steam": 14
+      }
+    },
+    "OG / Veteran Account": {
+      "count": 37,
+      "platforms": {
+        "Fortnite": 14,
+        "Minecraft": 3,
+        "Steam": 20
+      }
+    },
+    "Age Verified": {
+      "count": 1,
+      "platforms": {
+        "Steam": 1
       }
     }
   },
@@ -282,7 +311,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -297,7 +326,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -312,7 +341,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -327,7 +356,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -342,7 +371,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -357,7 +386,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -372,7 +401,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -387,7 +416,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -402,7 +431,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -417,7 +446,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -432,7 +461,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -447,7 +476,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -462,7 +491,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -477,7 +506,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -492,7 +521,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -507,7 +536,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -522,7 +551,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -537,7 +566,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -552,7 +581,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -567,7 +596,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -582,7 +611,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -597,7 +626,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -612,7 +641,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -627,7 +656,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -642,7 +671,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -657,7 +686,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -672,7 +701,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -687,7 +716,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -702,7 +731,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -717,7 +746,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -732,7 +761,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -747,7 +776,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -762,7 +791,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -777,7 +806,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -792,7 +821,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -807,7 +836,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -822,7 +851,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -837,7 +866,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -852,7 +881,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -867,7 +896,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -882,7 +911,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -897,7 +926,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -912,7 +941,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -927,7 +956,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -942,7 +971,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -957,7 +986,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -972,7 +1001,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -987,7 +1016,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Roblox",
@@ -1002,7 +1031,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1017,7 +1046,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1032,7 +1061,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1047,7 +1076,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1062,7 +1091,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1077,7 +1106,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1092,7 +1121,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1107,7 +1136,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1122,7 +1151,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1137,7 +1166,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1152,7 +1181,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1167,7 +1196,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1182,7 +1211,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1197,7 +1226,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1212,7 +1241,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1227,7 +1256,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1242,7 +1271,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1257,7 +1286,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1272,7 +1301,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1287,7 +1316,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1302,7 +1331,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1317,7 +1346,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1332,7 +1361,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1347,7 +1376,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Fortnite",
@@ -1362,7 +1391,471 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "PC/PSN/XBOX 63 skins | Blue Squire | Royale Knight | Rogue Agent | Blackheart | The Visitor | Zenith | The Prisoner | Carbide | Rox | ... | NJA2658",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307253222a!pcpsnxbox-63-skins--blue-squire--royale-knight--ro/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "PC/PSN/XBOX 71 skins | Championship Aura | FNCS Defender | Hard-Won Treasure | Midnight Scythe | Optimus Prime | Spectra Knight | Hade... | NJA2415",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307253066a!pcpsnxbox-71-skins--championship-aura--fncs-defend/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "PC/PSN/XBOX 89 skins | The Reaper | Elite Agent | Vintage | Rust Bucket | Buckled | Slashed | Reaper | Ol' Woody | Take The L | Hot Ma... | NJA2417",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307253038a!pcpsnxbox-89-skins--the-reaper--elite-agent--vinta/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PC/PSN/XBOX/SWITCH] (132 SKINS) Sparkle Specialist, The Reaper, Darth Maul, Chun-Li, Atom Eve, Gaara, Floss, Fresh, Worm & More| Email Changeable",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/305065985a!pcpsnxboxswitch-132-skins-sparkle-specialist-the-r/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PC/PSN/XBOX/SWITCH] (123 SKINS) Streetwear Spark Messi, Sonny, Johnny Storm, Tatsuo, Marika, Superman, Green Ranger, Ziggy | Email Changeable",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/305065981a!pcpsnxboxswitch-123-skins-streetwear-spark-messi-s/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PC/PSN/XBOX/SWITCH] (140 SKINS) DeadMau5, Darth JarJar, ChewBacca, Terminator, Shaggy Rogers, Ghost Face, Butt-Head, Davy Jones| Email Changeable",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/305065971a!pcpsnxboxswitch-140-skins-deadmau5-darth-jarjar-ch/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PC/PSN/XBOX/SWITCH] (60 SKINS) Ariana Grande, MJ(No Way Home), Doctor Strange, The Burning Wolf, Erisa, Sakura Haruno & More | Email Changeable",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/305065967a!pcpsnxboxswitch-60-skins-ariana-grande-mjno-way-ho/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[EMAIL CHANGEABLE] [STACKED] Skins: 165 | The Crane Kick, Eren Jaeger, Toona Fish, Raiden, Solid Snake, Ashoka Tano, [PC+PS4/5+XBOX+SWITCH] #14220",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/306904108a!email-changeable-stacked-skins-165--the-crane-kick/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[EMAIL CHANGEABLE] [STACKED] Skins: 259 |  Throwback Axe, Take The Elf, Wilde, Midas (Fully Golden), Spidergwen (Stacy) [PC+PS4/5+XBOX+SWITCH] #14189",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/306904110a!email-changeable-stacked-skins-259---throwback-axe/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[EMAIL CHANGEABLE] [STACKED] Skins: 214 | The Axe Of Champions 2.0, Eren Jaeger, Backlash, Star Wand, Harley Hitter, [PC+PS4/5+XBOX+SWITCH] #14327",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/306904112a!email-changeable-stacked-skins-214--the-axe-of-cha/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[EMAIL CHANGEABLE] [STACKED] Skins: 215 | Laugh It Up, Hot Marat, Take The Elf, Spidergwen (Stacy), Wingman, [PC+PS4/5+XBOX+SWITCH] #14330",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/306904113a!email-changeable-stacked-skins-215--laugh-it-up-ho/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PSN/PC/XBOX/NIN]+126 SKINS+ELITE AGENT+FRESH+THE REAPER",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307412479a!psnpcxboxnin126-skinselite-agentfreshthe-reaper/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PSN/PC/XBOX/NIN]+37 SKINS+DUSTY+ERISA+PROWLER",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307412469a!psnpcxboxnin37-skinsdustyerisaprowler/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PSN/PC/XBOX/NIN]+80 SKINS+CATALYST+EVIE+POLAR PEELY",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307412459a!psnpcxboxnin80-skinscatalysteviepolar-peely/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PSN/PC/XBOX/NIN]+75 SKINS+TRAVIS SCOTT+OG STW FOUNDERS+HYBRID",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307412450a!psnpcxboxnin75-skinstravis-scottog-stw-foundershyb/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "*Travis Scott* 197Skins|Shady Doggo,Reflex,Midas,Neo Versa,Blaze,Dummy,Bugha,Echo,Focus,Recon Expert,Siren,Monks,Hana,Kyra,Crystal| [PC/PSN/XBOX]",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307438113a!travis-scott-197skinsshady-doggoreflexmidasneo-ver/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "*Take The L* 17Skins|3050Vbucks,OG STW,Drift,Warpaint,Burnout,Liteshow,Battlehawk,Raptor,Raven,Teknique,Warthog| [PC/XBOX/PSN]",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307438090a!take-the-l-17skins3050vbucksog-stwdriftwarpaintbur/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "(SALE!) BEERUS+SLAYER JUICE WRLD+VEGETAFA  PC/PSN/NIN (696+COSMETICS) 75 SKINS | +800 VB",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307403537a!sale-beerusslayer-juice-wrldvegetafa--pcpsnnin-696/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "FA (SALE!) PC/PSN/XBOX/NIN (954+COSMETICS) 149 SKINS | BLACK KNIGHT+SPARKLE SPECIALIST+FLOSS+AC/DC+ROYALE KNIGHT+BLUE SQUIRE+MAKO+THE REAPER OG SKINS",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307385935a!fa-sale-pcpsnxboxnin-954cosmetics-149-skins--black/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "EMAIL CHANGEABLE [PC/PSN/XBOX/NIN] 269 SKINS [ HOT MARAT+TAKE THE ELF+HAVOC+GOLD MIDAS+SING ALONG+RAGE+TONY STARK+DOOM+DOCTOR DOOM ]",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307183585a!email-changeable-pcpsnxboxnin-269-skins--hot-marat/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "EMAIL CHANGEABLE [PC/PSN/XBOX/NIN] 172 SKINS [ MAKO+FLOSS+ROYALE KNIGHT+THE REAPER+OMEGA STAGE 5+LAUGH IT UP+HOT MARAT+FISHSTICK WC ]",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307183561a!email-changeable-pcpsnxboxnin-172-skins--makofloss/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "NO.70585+ (PC/PSN/XBOX/Nin) + 184 Skins | STW,Take The L,Elite Agent,Peely,Prodigy,Rose Team Leader,The Ace,The Reaper,Warpaint,Bl | Full Email Access",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307167532a!no70585-pcpsnxboxnin--184-skins--stwtake-the-lelit/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "NO.70584+ (PC/PSN/XBOX/Nin) + 47 Skins | Blue Squire,Lara Croft,The Ace,Wingman,Neymar Jr,Santa Dogg,Slayer Juice WRLD,Solid Snake,| Full Email Access",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307095639a!no70584-pcpsnxboxnin--47-skins--blue-squirelara-cr/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "NO.70578 + (PC/PSN/XBOX/Nin) + 26 Skins | Blue Squire,Ezio Auditore,Royale Knight,Rap Boy,Slim Shady,Blanka,Sakura,Polar Peely,Drif| Full Email Access",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307029367a!no70578--pcpsnxboxnin--26-skins--blue-squireezio-a/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "#584 [ Instant Delivery ] 231 skins | OG STW | MERRY MINT AXE | Neo Versa | Gold Midas | Gold TNTina | Gold Brutus | Gold Meowscles | Prodigy | Clutch",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/306261209a!584--instant-delivery--231-skins--og-stw--merry-mi/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "#583 [ Instant Delivery ] 290 skins | LEVIATHAN AXE | Gold Midas | Gold TNTina | Gold Brutus | Gold Meowscles | Striker Specialist | Red Knight",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/306259298a!583--instant-delivery--290-skins--leviathan-axe--g/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "151 skins | Get Griddy | Eren Jaeger | Joltara | Malik | Mizuki | Nezumi | Paradigm (Reality-659) | Peter Griffin | Red Knight | A6654",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307421918a!151-skins--get-griddy--eren-jaeger--joltara--malik/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "151 skins | Midas | Brutus | Astroworld Cyclone | Unchained Ramirez | Get Griddy | Renzo the Destroyer | Nezumi | Kado Thorne | A6715",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307421913a!151-skins--midas--brutus--astroworld-cyclone--unch/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "[PS,PC,XBOX] * REBIRTH HARLEY QUINN * 2 Skins |Santa Dogg,Sigil Of The Alliance War,FishStick Janky,Lug Axe,The Rick Dance,Call Me, Full Email Access",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/305271026a!pspcxbox--rebirth-harley-quinn--2-skins-santa-dogg/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Fortnite",
+      "source": "PlayerAuctions",
+      "title": "#US789 [PC/PSN/XBOX] 198 SKINS | RENEGADE RAIDER | MASTER CHIEF | NARUTO UZUMAKI | RONIN | OMEGAROK | THE ORIGIN | PETER GRIFFIN | TORIN | FROSTBITE |",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/fortnite-account/307286731a!us789-pcpsnxbox-198-skins--renegade-raider--master/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1377,7 +1870,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1392,7 +1885,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1407,7 +1900,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1422,7 +1915,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1437,7 +1930,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1452,7 +1945,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1467,7 +1960,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1482,7 +1975,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1497,7 +1990,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1512,7 +2005,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1527,7 +2020,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1542,7 +2035,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1557,7 +2050,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1572,7 +2065,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1587,7 +2080,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1602,7 +2095,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1617,7 +2110,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1632,7 +2125,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1647,7 +2140,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1662,7 +2155,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1677,7 +2170,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1692,7 +2185,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1707,7 +2200,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Minecraft",
@@ -1722,7 +2215,460 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft: PREMIUM JAVA/BEDROCK EDITION Hypixe/Available | Licensed Minecraft |Data Change|Full Access| Instant Delivery **uOHyPd1**",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307286144a!minecraft-premium-javabedrock-edition-hypixeavaila/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "[Minecraft: PREMIUM JAVA/BEDROCK EDITION] | Hypixel | Licensed Minecraft | Data Change | Full Access | Instant Delivery **uOHyPd2**",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307186769a!minecraft-premium-javabedrock-edition--hypixel--li/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "[Minecraft: PREMIUM JAVA/BEDROCK EDITION] | Hypixel | Licensed Minecraft | Data Change | Full Access | Instant Delivery **uOHyPd2**",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307186770a!minecraft-premium-javabedrock-edition--hypixel--li/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft: PREMIUM JAVA & BEDROCK EDITION | Home + Menace Cape | Hypixe/Available | Licenced Minecraft |Data Change|Full Access| Instant Delivery",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305179430a!minecraft-premium-java--bedrock-edition--home--men/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft: PREMIUM JAVA & BEDROCK EDITION | Home ,Menace | Hypixe/Available | Licenced Minecraft |Data Change|Full Access| Instant Delivery",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/303204561a!minecraft-premium-java--bedrock-edition--home-mena/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft: PREMIUM JAVA & BEDROCK EDITION | Home ,Menace | Hypixe/Available | Licenced Minecraft |Data Change|Full Access| Instant Delivery",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/303204554a!minecraft-premium-java--bedrock-edition--home-mena/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft: PREMIUM JAVA & BEDROCK EDITION | Home ,Menace | Hypixe/Available | Licenced Minecraft |Data Change|Full Access| Instant Delivery",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/303204546a!minecraft-premium-java--bedrock-edition--home-mena/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Java+Bedrock+Minecraft Experience Cape+3 Other Capes (Pan+Common+Follower's) Hypixel Available + Email+Nickname Changeable 370859",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/306421650a!javabedrockminecraft-experience-cape3-other-capes-/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Java+Bedrock+5 Capes (Purple Heart+Pan+Common+15th Anniversary+Follower's) Hypixel Available + Email+Nickname Changeable 709457",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/306420303a!javabedrock5-capes-purple-heartpancommon15th-anniv/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Java+Bedrock+Rare Cape - Founder's+2 Other Capes (Common+Pan) Hypixel Available (NO BANS) + Email+Nickname Changeable+Full Access 150471",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/306418663a!javabedrockrare-cape--founders2-other-capes-common/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Java+Bedrock+Rare Cape - Founder's+2 Other Capes (Common+Pan) Hypixel Available (NO BANS) + Email+Nickname Changeable+Full Access 299810",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/306418652a!javabedrockrare-cape--founders2-other-capes-common/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft Java Edition (Microsoft Account) full access | NO BAN Hypixe#53727#54004",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307303182a!minecraft-java-edition-microsoft-account-full-acce/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft Java Edition (Microsoft Account) full access | NO BAN Hypixe#53727#54003",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307302119a!minecraft-java-edition-microsoft-account-full-acce/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft Java Edition (Microsoft Account) full access | NO BAN Hypixe#53727#54002",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307301809a!minecraft-java-edition-microsoft-account-full-acce/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft Java Edition (Microsoft Account) full access | NO BAN Hypixe#53727#54001",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307301533a!minecraft-java-edition-microsoft-account-full-acce/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft | PAN Cape + Migrator Cape | Java + Bedrock | Full Access | Instant Delivery | Premium Accounts Always | No Ban Hypixel **p2uiBt1**",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/306685119a!minecraft--pan-cape--migrator-cape--java--bedrock-/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft | Pan Cape + Migrator Cape + Common Cape | Java & Bedrock + Legends | Full Access | Instant Delivery | NJA7257",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/306421053a!minecraft--pan-cape--migrator-cape--common-cape--j/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft: PREMIUM JAVA/BEDROCK EDITION Hypixe/Available | Licensed Minecraft |Data Change|Full Access| Instant Delivery **uOHyPd1**",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305822956a!minecraft-premium-javabedrock-edition-hypixeavaila/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "#VC78 Max Th17 / BH10 / Full Profile Unlocked / Hero(51,52,41,46,25,12) / 12x EPIC EQ./ 8x Skins /",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305441492a!vc78-max-th17--bh10--full-profile-unlocked--hero51/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "#VC79 Max Th15 / BH8 / Full Profile Unlocked / Hero(58,81,42,48,32,1) / 6x EPIC EQ./ 3x Skins /",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305441493a!vc79-max-th15--bh8--full-profile-unlocked--hero588/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "#VC4 Semi Max Th18 / Full Profile Unlocked / Hero(60,80,41,46,20) / 6x EPIC EQ./ 350 Medals / 4x Skins",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305441494a!vc4-semi-max-th18--full-profile-unlocked--hero6080/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "#VC73 Max Th17 / BH10 / Full Profile Unlocked / Hero(62,77,44,40,22,0) / 6x EPIC EQ./ 4x Skins /",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305441495a!vc73-max-th17--bh10--full-profile-unlocked--hero62/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "| JAVA + BEDROCK | 10 CAPES | LEVEL ON HYPIXEL 3 | IfRsB |",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307228645a!-java--bedrock--10-capes--level-on-hypixel-3--ifrs/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "| JAVA + BEDROCK | 11 CAPES | LEVEL ON HYPIXEL 1 | IgWPG |",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307222273a!-java--bedrock--11-capes--level-on-hypixel-1--igwp/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Java + Bedrock | Hypixel Available | Full License | Name and Email Changeable",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307346598a!java--bedrock--hypixel-available--full-license--na/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "#MC375 Minecraft | Default | Hypixel Level 1 | Java+Bedrock | Capes x4: Pan, Yearn, Common, MCC 15th Year | No ban | Change Nick and Full access + ema",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305997504a!mc375-minecraft--default--hypixel-level-1--javabed/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "#MC376 Minecraft | Default | Hypixel Level 6 | Java+Bedrock | Capes x3: Pan, Common, MCC 15th Year | No ban | Change Nick and Full access + email",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/305997505a!mc376-minecraft--default--hypixel-level-6--javabed/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "VIP+ | 34 SW STAR | DIAMOND DIVISIONS (NOTES + GREEN STAR) | FULL ACCESS /",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307156595a!vip--34-sw-star--diamond-divisions-notes--green-st/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "MVP+ | 140 LVL | 25000 DUELS WIN | FULL ACCESS /",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307155901a!mvp--140-lvl--25000-duels-win--full-access-/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Minecraft",
+      "source": "PlayerAuctions",
+      "title": "Minecraft Java & Bedrock Edition | Fresh FA | Full Email & Password Change",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/minecraft-account/307285573a!minecraft-java--bedrock-edition--fresh-fa--full-em/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1737,7 +2683,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1752,7 +2698,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1767,7 +2713,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1782,7 +2728,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1797,7 +2743,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1812,7 +2758,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1827,7 +2773,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1842,7 +2788,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1857,7 +2803,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1872,7 +2818,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1887,7 +2833,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1902,7 +2848,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1917,7 +2863,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1932,7 +2878,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1947,7 +2893,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1962,7 +2908,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1977,7 +2923,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -1992,7 +2938,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -2007,7 +2953,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -2022,7 +2968,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -2037,7 +2983,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -2052,7 +2998,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -2067,7 +3013,7 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
     },
     {
       "platform": "Steam",
@@ -2082,7 +3028,469 @@
       "categories": [
         "General"
       ],
-      "scraped_at": "2026-12-31T16:03:01.688053"
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "VERY RARE 5 DIGIT STEAM ID [6000X] | 12 SEPTEMBER 2003 CREATED | 23 YEARS SERVICE | CS2 5 & 10 YEAR VETERAN COIN | NO BAN",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307432270a!very-rare-5-digit-steam-id-6000x--12-september-200/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "VERY RARE 5 DIGIT STEAM ID [2XXXX] | 12 SEPTEMBER 2003 CREATED | 23 YEARS SERVICE | CS2 5 & 10 YEAR VETERAN COIN | NO BAN",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307112219a!very-rare-5-digit-steam-id-2xxxx--12-september-200/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "VERY RARE 3 CHARACTER STEAM USERNAME [XXX] | 22 JULY 2010 CREATED | 16 YEARS OLD SERVICE | NO BAN | INSTANT DELIVERY",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307112202a!very-rare-3-character-steam-username-xxx--22-july-/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Steam Account - Microsoft Flight Simulator, X-Plane 11 / 13 nov 2018 reg | + Mail | + Change Data | Full Access | Instant Delivery 24/7",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307388515a!steam-account--microsoft-flight-simulator-xplane-1/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Steam Account - Age of Mythology EX plus Tale of the Dragon   / +Email / Full Access / Instant Delivery 24/7",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307388409a!steam-account--age-of-mythology-ex-plus-tale-of-th/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Steam Account - Blair Witch / +Email / Full Access / All Change Data / Instant Delivery 24/7 Online",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307388362a!steam-account--blair-witch--email--full-access--al/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Steam Account - Chivalry 2 / +Email / Full Access / All Change Data / Instant Delivery 24/7 Online",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307388339a!steam-account--chivalry-2--email--full-access--all/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "500+ Idle HOURS - APEX EDITION ARMA 3 - 4 DLC's [APEX+Karts+Helicopters+Marksmen]+Portal 2+Left 4 Dead 2 Games 803172",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307299001a!500-idle-hours--apex-edition-arma-3--4-dlcs-apexka/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "500+ Idle HOURS - APEX EDITION ARMA 3 - 4 DLC's [APEX+Karts+Helicopters+Marksmen]+Portal 2+Left 4 Dead 2 Games 501093",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307298972a!500-idle-hours--apex-edition-arma-3--4-dlcs-apexka/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Fresh ARMA 3 APEX EDITION - 4 DLC's [APEX+Karts+Helicopters+Marksmen]+PAYDAY 2+Outlast 2 account (0 hours) 483162",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307298966a!fresh-arma-3-apex-edition--4-dlcs-apexkartshelicop/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "[4 TOP VR GAMES+ORIGINAL EMAIL] BLADE & SORCERY+RIVEN+Ghosts Of Tabor+rFactor 2+2-4 Years old Steam+You can add Friends+Full Access 900625",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307298961a!4-top-vr-gamesoriginal-email-blade--sorceryrivengh/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "[STEAM] 23 OCTOBER 2003 CREATED | 23 YEARS OLD SERVICE | CS2 5 & 10 YEAR VETERAN COIN (NO PRIME) | 8 GAMES | 6 DIGIT ID | NO BAN | INSTANT DELIVERY",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/306988342a!steam-23-october-2003-created--23-years-old-servic/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "[STEAM] 6 OCTOBER 2003 CREATED | 23 YEARS OLD SERVICE | CS2 5 & 10 YEAR VETERAN COIN (NO PRIME) | 8 GAMES | 6 DIGIT ID | NO BAN | INSTANT DELIVERY",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/306988344a!steam-6-october-2003-created--23-years-old-service/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "[STEAM] 4 OCTOBER 2003 CREATED | 23 YEARS OLD SERVICE | CS2 5 & 10 YEAR VETERAN COIN (NO PRIME) | 8 GAMES | 6 DIGIT ID | NO BAN | INSTANT DELIVERY",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/306988345a!steam-4-october-2003-created--23-years-old-service/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "VERY RARE 4 CHARACTER STEAM USERNAME [XXXX] | 8 APRIL 2008 CREATED | 18 YEARS OLD SERVICE | NO BAN | INSTANT DELIVERY",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/306500600a!very-rare-4-character-steam-username-xxxx--8-april/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Age Verified",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "[PC] Garry's Mod (Steam Account) - (Full Email Access)(original Email)(Instant Delivery)",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307405186a!pc-garrys-mod-steam-account--full-email-accessorig/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Dayz Steam | Can Not Change Steam Email | No Vac Ban | Instant Delivery",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307222240a!dayz-steam--can-not-change-steam-email--no-vac-ban/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "[ID:121036][PRIME][PREMIER MODE AVAILABLE][FACEIT READY][VERY RARE][COMMENDATIONS 3x7039] UN (UNRANKED || 0 MM || 93 HOURS || MEDALS)",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/305204143a!id121036primepremier-mode-availablefaceit-readyver/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "[OE] 23 YEARS OLD , 6 DIGIT 10 YEAR VETERAN COIN + ORIGINAL EMAIL STEAM ACCOUNT FOR CS GO ( CSGO )",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307022222a!oe-23-years-old--6-digit-10-year-veteran-coin--ori/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "DAYZ  Steam ( 0 - 500 hours ) Region Free + Full Access + Original Email + Instant Delivery 24/7",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/305692201a!dayz--steam--0--500-hours--region-free--full-acces/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "DAYZ  Steam ( 0 - 500 hours ) Region Free + Full Access + Original Email + Instant Delivery 24/7",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/303761690a!dayz--steam--0--500-hours--region-free--full-acces/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Steam account: The Amazing Spider-Man (tasm)",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307297760a!steam-account-the-amazing-spiderman-tasm/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "DayZ - 3400 Hours | Instant Delivery | Full Access",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307135688a!dayz--3400-hours--instant-delivery--full-access/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "10.000+ Hours(idled) (10K+) on 12 Games Original Email (CS2) (CSGO) (PUBG) +More",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/306940443a!10000-hoursidled-10k-on-12-games-original-email-cs/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "Steam [Phone SMS Verified] Original Email Fresh New Account Perfect for COD PUBG Warzone",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/306939832a!steam-phone-sms-verified-original-email-fresh-new-/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "#ET194 [STEAM] 580$ spent Resident Evil Re:Verse  0 hrs. Crash Bandicoot N. Sane Trilogy  53 hrs. Resident Evil Village\n 37 hrs. | 4 steam lvl | 9",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/305430130a!et194-steam-580-spent-resident-evil-reverse--0-hrs/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "#ET202 [STEAM] 1040$ spent Europa Universalis IV  5207 hrs. Crusader Kings III  5057 hrs. Hearts of Iron IV  2865 hrs. | 4 steam lvl | 22 games",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/305430132a!et202-steam-1040-spent-europa-universalis-iv--5207/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "#ET273 [STEAM] 373$ spent Football Manager 2016  1001 hrs. Football Manager 2017  280 hrs.",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/305430133a!et273-steam-373-spent-football-manager-2016--1001-/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "General"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "#ET275 [STEAM] 425$ spent F1 25  376 hrs. Euro Truck Simulator 2  374 hrs. Apollo Justice: Ace Attorney Trilogy",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/305430134a!et275-steam-425-spent-f1-25--376-hrs-euro-truck-si/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
+    },
+    {
+      "platform": "Steam",
+      "source": "PlayerAuctions",
+      "title": "| DAYZ | 423 HOURS | 4 BONUS GAMES | The Seven Deadly Sins: Origin | AION 2 | ROB RUN | WARDOGS | INSTANT DELIVERY | J0UWD |",
+      "price_usd": 0.0,
+      "url": "https://www.playerauctions.com/steam-account/307157049a!-dayz--423-hours--4-bonus-games--the-seven-deadly-/",
+      "seller": "",
+      "rating": "",
+      "delivery": "Varies",
+      "sold": "",
+      "categories": [
+        "Items / Currency",
+        "OG / Veteran Account"
+      ],
+      "scraped_at": "2027-01-01T16:22:28.185385"
     }
   ],
   "search_urls": {
